@@ -269,6 +269,7 @@ a:hover { color: #60a5fa; }
   margin: 0;
   color: var(--text-muted);
 }
+.section-header p + p { margin-top: 0.65rem; }
 
 .muted { color: var(--text-muted); }
 .small { font-size: 0.9rem; }
@@ -528,6 +529,8 @@ a:hover { color: #60a5fa; }
   font-size: 1rem;
   margin-bottom: 0.35rem;
 }
+.footer-brand a { text-decoration: none; }
+.footer-brand a:hover { text-decoration: underline; }
 .footer-nav {
   list-style: none;
   padding: 0;
