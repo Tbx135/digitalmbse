@@ -7,8 +7,15 @@ Source of truth for the digitalmbse.com website and any Digital MBSE marketing c
 **Tagline / intro (canonical):**
 > Digital MBSE Solutions is a specialized engineering consulting firm delivering advanced solutions across Model-Based Systems Engineering (MBSE), Artificial Intelligence, Robotics, and Physical AI.
 
-- Hero eyebrow: `MBSE · AI · Robotics · Physical AI`
-- Hero headline: "Engineering consulting for complex, intelligent systems"
+- Primary audience (approved by Dan, Nov 30 2026): regulated medical device makers and hospitals & health systems, while keeping robotics, nuclear & energy, and the team's systems/software background visible.
+- Hero eyebrow: `Medical devices · Robotics · Nuclear & energy · AI`
+- Hero headline: "Systems engineering, V&V, and test automation for regulated medical devices, accelerated by AI"
+- "Who we help" (home): medical device manufacturers; hospitals & health systems; robotics & safety-critical programs; nuclear & energy.
+- Experience wording: team-level only ("our team brings experience in surgical robotics, medical device software, nuclear safety-critical systems, and systems and software engineering"). Do not add new year counts or metrics.
+- **Approved "Standards we work to" list (only these):** IEC 62304 with AAMI TIR45 next to it, ISO 14971, IEC 62366-1, ISO 13485, 21 CFR 820, IEC 60601-1, ASME NQA-1. Plain-text badges, never certification logos. Do not add others (e.g. IEC 81001-5-1, FDA cybersecurity) without Dan's OK.
+- AI positioning: "AI-accelerated engineering, human-verified results." Speak generically about AI in implementation (requirements, architecture, code, tests, documentation/traceability, V&V support). Guardrails stay generic: human review, traceability, tools validated for intended use, fits the client's quality system.
+- Engagement models: assessments, defined projects, embedded engineering; commercial models fixed price, T&M with a cap, T&M, or a mix. No specific durations or prices. Contact is by email; "We respond within one business day. NDAs welcome before any technical discussion."
+- On hold pending Dan: Results/case studies, founder bio/headshot/credentials, "senior-led firm" wording, values list, additive materials and fixture turnaround times. No contact form or booking link (email only).
 - Location: **Pennsylvania** (never a town or street address).
 - Robot-as-a-Service (RaaS) and high-hazard-cell work is *one application* under AI, Robotics & Physical AI — never the headline.
 
@@ -64,8 +71,8 @@ Scheme is strictly **blue / black / white**. No other accent colors.
 - **Stack rows:** numbered blue circles (`.stack-row`, `.stack-num`) for process steps (Approach page).
 - **Callout:** left 4px blue bar on surface — for a short invitation, never a disclaimer.
 - **CTA band:** blue gradient, centered H2 + one sentence + "Go to Contact" button at the bottom of every page except Contact.
-- **Nav (all pages):** Home · Capabilities · Approach · Systems Engineering · Additive Lab · About · Contact + header CTA.
-- **Footer:** company name + one-line descriptor ("Engineering consulting across MBSE, AI, Robotics, and Physical AI. Pennsylvania."), company email `info@digitalmbse.com`, Services column linking to the six capability anchors, Navigate column, © line, and "Founded 2023".
+- **Nav (all pages):** Home · Capabilities · Medical Devices · AI-Enabled Engineering · Approach · About · Contact + header CTA. Systems Engineering and Additive Lab pages stay live and are linked from the footer and from capabilities areas 02 and 05.
+- **Footer:** company name + one-line descriptor ("Engineering consulting across MBSE, AI, Robotics, and Physical AI for medical device, robotics, and safety-critical programs. Pennsylvania."), company email `info@digitalmbse.com`, Services column linking to the eight capability anchors, Navigate column (all nine pages), © line, and "Founded 2023".
 
 ## 6. Imagery
 
@@ -100,15 +107,17 @@ Scheme is strictly **blue / black / white**. No other accent colors.
 
 | Page | Title | Content |
 |---|---|---|
-| `index.html` | MBSE, AI, Robotics & Physical AI Engineering Consulting \| Digital MBSE Solutions | Hero (tagline), six-area grid → capabilities anchors, model-driven section, Why us, CTA |
-| `capabilities.html` | Capabilities & Core Services | All six areas, numbered 01–06, card per sub-service |
-| `approach.html` | Approach | Discover → Model → Simulate → Build → Verify; forward deployed engineering; where we apply it |
+| `index.html` | Medical Device Systems Engineering, V&V & Test Automation \| Digital MBSE Solutions | Medical-device hero, Who we help, Standards we work to, eight-area grid (with canonical intro), AI teaser → ai.html, model-driven section, Why us, CTA |
+| `medical-devices.html` | IEC 62304 & ISO 14971 Systems Engineering and V&V Support | Design-controls support by approved standard, hospitals & health systems, why teams choose us, CTA |
+| `ai.html` | AI-Enabled Engineering for Regulated Medical Devices | Where AI supports implementation (generic), guardrails, CTA. Dan will supply a detailed AI table later. |
+| `capabilities.html` | Capabilities: Systems Engineering, V&V, Test Automation & AI | Eight areas numbered 01–08, card per sub-service, "Typical deliverables" on new services, one generic AI line per area |
+| `approach.html` | Our Approach & Ways to Work With Us | Discover → Model → Simulate → Build → Verify; forward deployed engineering; where we apply it; Ways to work with us (`#ways-to-work`) |
 | `systems-consulting.html` | Systems & Software Architecture | Area 02 deep dive |
 | `additive-manufacturing.html` | Prototyping & Rapid Manufacturing | Area 05 deep dive, lab gallery |
 | `about.html` | About | Tagline, team experience, principles, company (Pennsylvania; founded in 2023 by Daniel S. Menoher, Founder) |
-| `contact.html` | Contact | Company email `info@digitalmbse.com`; legal name + Pennsylvania + founded 2023 |
+| `contact.html` | Contact | Company email `info@digitalmbse.com`, response/NDA line; legal name + Pennsylvania + founded 2023 |
 
-Capability anchors: `#product-development`, `#systems-software-architecture`, `#ai-robotics-physical-ai`, `#simulation-digital-twins`, `#prototyping-manufacturing`, `#verification-validation-testing`.
+Capability anchors: `#product-development`, `#systems-software-architecture`, `#ai-robotics-physical-ai`, `#simulation-digital-twins`, `#prototyping-manufacturing`, `#verification-validation-testing`, `#engineering-benchmarking`, `#offshore-distributed-teams`.
 
 ### SEO & sharing
 - Every page: unique `<title>` ending in "| Digital MBSE Solutions", unique meta description, canonical link, and Open Graph/Twitter tags (title, description, image).
@@ -146,13 +155,14 @@ Digital MBSE Solutions is a specialized engineering consulting firm delivering a
 0. Product Development & Roadmapping
 - End-to-End Product Engineering: Comprehensive product development services from initial concept exploration and early-stage engineering through implementation.
 - Discovery & Requirements Workshops: Collaborative discovery sessions for greenfield projects to elicit business objectives, conduct mission analysis, and define target customer use cases.
-- Human Factors & User Research: Human factors engineering combined with user feedback studies and iterative design activities to optimize user experience and product ergonomics.
+- Human Factors & User Research: Human factors engineering combined with user feedback studies and iterative design activities to optimize user experience and product ergonomics. For medical devices: use specifications, task analysis, use-related risk analysis, and formative and summative study planning aligned with IEC 62366-1.
 - Roadmapping & Specification: Translation of research insights into structured product feature catalogs, long-term development roadmaps, and detailed prototype requirements.
 
 1. Systems & Software Architecture
 - End-to-End Systems Engineering: Comprehensive system architecture design, requirements definition, functional decomposition, and interface control management.
 - Model-Based Systems Engineering (MBSE): Development of robust SysML/UML system models to streamline engineering workflows and maintain single-source-of-truth traceability.
 - Software Architecture & Enterprise Acceleration: Scalable enterprise software architecture, delivered by forward-deployed engineers who work alongside your team and bring a ready toolkit of templates, models, automation frameworks, and AI-assisted development pipelines, so the work starts fast.
+- Custom Software Development: Custom engineering software, test tools, simulators, data pipelines, and device-side software, built to the documentation expectations of a regulated software lifecycle.
 
 2. AI, Robotics & Physical AI Integration
 - Robotics & Autonomous Systems: Custom software and system development for autonomous robotics, motion control, perception systems, and computer vision integration.
@@ -168,5 +178,14 @@ Digital MBSE Solutions is a specialized engineering consulting firm delivering a
 
 5. Verification, Validation & Testing Services
 - Full-Suite V&V Testing: Rigorous integration testing, system-level validation, custom test fixture design, and automated test execution to ensure quality and compliance.
+- V&V Lab Design & Setup: Lab architecture, equipment and instrumentation, test fixtures, procedures, data management, staffing, and validation of tools and test systems.
+- Automated Test Architecture: Automation frameworks, HIL/SIL test benches, CI/CD integration, and automated reporting traced to requirements.
+- Test Fixture Design & Prototyping: Custom fixtures, jigs, and test tooling designed and printed in the in-house additive lab and integrated with sensors and automation (also referenced under area 4).
 
-On the website, areas 0–5 display as **01–06**.
+6. Engineering Benchmarking & Organizational Analysis
+- Benchmarking & Organizational Analysis: Benchmark processes, tools, cycle times, and test coverage against industry practice; assess team structure, roles, and handoffs; deliver a prioritized improvement roadmap.
+
+7. Offshore & Distributed Team Review, Setup & Organization
+- Distributed Team Review & Setup: Assess existing offshore teams, design the operating model for new ones, define roles, interfaces, and quality gates, and set up processes and tooling that keep distributed work traceable and compliant.
+
+On the website, areas 0–7 display as **01–08**. Areas 6 and 7 and the new sub-services were approved by Dan on Nov 30, 2026.
