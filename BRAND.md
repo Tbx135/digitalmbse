@@ -15,7 +15,10 @@ Source of truth for the digitalmbse.com website and any Digital MBSE marketing c
 - **Approved "Standards we work to" list (only these):** IEC 62304 with AAMI TIR45 next to it, ISO 14971, IEC 62366-1, ISO 13485, 21 CFR 820, IEC 60601-1, ASME NQA-1. Plain-text badges, never certification logos. Do not add others (e.g. IEC 81001-5-1, FDA cybersecurity) without Dan's OK.
 - AI positioning: "AI-accelerated engineering, human-verified results." Speak generically about AI in implementation (requirements, architecture, code, tests, documentation/traceability, V&V support). Guardrails stay generic: human review, traceability, tools validated for intended use, fits the client's quality system.
 - Engagement models: assessments, defined projects, embedded engineering; commercial models fixed price, T&M with a cap, T&M, or a mix. No specific durations or prices. Contact is by email; "We respond within one business day. NDAs welcome before any technical discussion."
-- On hold pending Dan: Results/case studies, founder bio/headshot/credentials, "senior-led firm" wording, values list, additive materials and fixture turnaround times. No contact form or booking link (email only).
+- Team description (approved Nov 30, 2026): "A senior-led firm. You work directly with experienced engineers, backed by a trusted network of specialists." Keep team-experience framing and the founder credit.
+- Our values (About, alongside "How we think"): Traceability · Ownership stays with you · Safety first · Practical AI, each with a one-line explanation.
+- Additive lab: FDM printer farm; materials PLA, PETG, ABS/ASA, TPU, and nylon and carbon-fiber-filled engineering filaments. Never name printer or filament brands. "Test fixtures for V&V" section uses existing `printed-fixture.png`; no turnaround times until Dan supplies them; no disclaimers.
+- On hold pending Dan: Results/case studies, founder bio/headshot/credentials, fixture turnaround times, the detailed AI table. No contact form or booking link (email only).
 - Location: **Pennsylvania** (never a town or street address).
 - Robot-as-a-Service (RaaS) and high-hazard-cell work is *one application* under AI, Robotics & Physical AI — never the headline.
 
@@ -113,8 +116,8 @@ Scheme is strictly **blue / black / white**. No other accent colors.
 | `capabilities.html` | Capabilities: Systems Engineering, V&V, Test Automation & AI | Eight areas numbered 01–08, card per sub-service, "Typical deliverables" on new services, one generic AI line per area |
 | `approach.html` | Our Approach & Ways to Work With Us | Discover → Model → Simulate → Build → Verify; forward deployed engineering; where we apply it; Ways to work with us (`#ways-to-work`) |
 | `systems-consulting.html` | Systems & Software Architecture | Area 02 deep dive |
-| `additive-manufacturing.html` | Prototyping & Rapid Manufacturing | Area 05 deep dive, lab gallery |
-| `about.html` | About | Tagline, team experience, principles, company (Pennsylvania; founded in 2023 by Daniel S. Menoher, Founder) |
+| `additive-manufacturing.html` | Prototyping & Rapid Manufacturing | Area 05 deep dive, materials, Test fixtures for V&V (`#test-fixtures`), lab gallery |
+| `about.html` | About | Tagline, senior-led team description + team experience, How we think, Our values, company (Pennsylvania; founded in 2023 by Daniel S. Menoher, Founder) |
 | `contact.html` | Contact | Company email `info@digitalmbse.com`, response/NDA line; legal name + Pennsylvania + founded 2023 |
 
 Capability anchors: `#product-development`, `#systems-software-architecture`, `#ai-robotics-physical-ai`, `#simulation-digital-twins`, `#prototyping-manufacturing`, `#verification-validation-testing`, `#engineering-benchmarking`, `#offshore-distributed-teams`.
