@@ -57,7 +57,7 @@ Scheme is strictly **blue / black / white**. No other accent colors.
 
 ## 5. Components
 
-- **Buttons:** `.btn-primary` (solid blue, white text), `.btn-secondary` (transparent, bright-blue border), `.btn-outline`. Header CTA: "Start a conversation" → contact.html.
+- **Buttons:** `.btn-primary` (solid blue, white text), `.btn-secondary` (transparent, bright-blue border), `.btn-outline`. Header CTA: "Start a conversation" → contact.html#get-in-touch (on the Contact page itself it is a mailto link).
 - **Cards:** surface background, 1px border, H3 + muted paragraph. One card per sub-service.
 - **Area numbers:** `01`–`06` in bright blue (`.area-num` / `.card-icon`) beside the area title.
 - **Checklists:** `.list-check` for short capability bullets.
@@ -86,9 +86,9 @@ Scheme is strictly **blue / black / white**. No other accent colors.
 
 | Term | Usage |
 |---|---|
-| **MBSE** | Model-Based Systems Engineering. Spell out on first use per page. |
+| **MBSE** | Model-Based Systems Engineering. Spell out on first use per page. The same rule applies to every acronym (V&V, HIL, SIL, SysML, UML, FDM). |
 | **SysML/UML** | Modeling languages for system models. |
-| **FDE accelerator** | Our proprietary Forward Deployed Engineering accelerator — tooling and AI-enabled pipelines for rapid software delivery. "Forward deployed engineering" = engineers embedded with the client team. |
+| **Forward-deployed engineering** | Engineers who work alongside the client team (in their lab, on their floor, or in their test cell) with a ready toolkit of templates, models, automation frameworks, and AI-assisted workflows. Do not use the shorthand "FDE accelerator" on the site; say it in plain English. |
 | **Physical AI** | Machine learning deployed onto physical hardware that senses and acts in the real world. |
 | **Digital twin** | High-fidelity model connected to system models / live data for monitoring, prediction, optimization. Lowercase unless starting a sentence. |
 | **HIL / SIL** | Hardware-in-the-loop / software-in-the-loop testing. Spell out HIL on first use. |
@@ -100,7 +100,7 @@ Scheme is strictly **blue / black / white**. No other accent colors.
 
 | Page | Title | Content |
 |---|---|---|
-| `index.html` | Digital MBSE \| MBSE, AI, Robotics & Physical AI Engineering Consulting | Hero (tagline), six-area grid → capabilities anchors, model-driven section, Why us, CTA |
+| `index.html` | MBSE, AI, Robotics & Physical AI Engineering Consulting \| Digital MBSE Solutions | Hero (tagline), six-area grid → capabilities anchors, model-driven section, Why us, CTA |
 | `capabilities.html` | Capabilities & Core Services | All six areas, numbered 01–06, card per sub-service |
 | `approach.html` | Approach | Discover → Model → Simulate → Build → Verify; forward deployed engineering; where we apply it |
 | `systems-consulting.html` | Systems & Software Architecture | Area 02 deep dive |
@@ -109,6 +109,11 @@ Scheme is strictly **blue / black / white**. No other accent colors.
 | `contact.html` | Contact | Company email `info@digitalmbse.com`; legal name + Pennsylvania + founded 2023 |
 
 Capability anchors: `#product-development`, `#systems-software-architecture`, `#ai-robotics-physical-ai`, `#simulation-digital-twins`, `#prototyping-manufacturing`, `#verification-validation-testing`.
+
+### SEO & sharing
+- Every page: unique `<title>` ending in "| Digital MBSE Solutions", unique meta description, canonical link, and Open Graph/Twitter tags (title, description, image).
+- `index.html` and `contact.html` carry `ProfessionalService` JSON-LD: name, URL, `info@digitalmbse.com`, founder credit, region PA only (no city or street).
+- Keep `sitemap.xml`, `robots.txt`, and `404.html` current when pages change.
 
 ## 10. Do / Don't
 
@@ -147,7 +152,7 @@ Digital MBSE Solutions is a specialized engineering consulting firm delivering a
 1. Systems & Software Architecture
 - End-to-End Systems Engineering: Comprehensive system architecture design, requirements definition, functional decomposition, and interface control management.
 - Model-Based Systems Engineering (MBSE): Development of robust SysML/UML system models to streamline engineering workflows and maintain single-source-of-truth traceability.
-- Software Architecture & Enterprise Acceleration: Scalable enterprise software architecture leveraging our proprietary FDE accelerator and AI-enabled development pipelines for rapid deployment.
+- Software Architecture & Enterprise Acceleration: Scalable enterprise software architecture, delivered by forward-deployed engineers who work alongside your team and bring a ready toolkit of templates, models, automation frameworks, and AI-assisted development pipelines, so the work starts fast.
 
 2. AI, Robotics & Physical AI Integration
 - Robotics & Autonomous Systems: Custom software and system development for autonomous robotics, motion control, perception systems, and computer vision integration.

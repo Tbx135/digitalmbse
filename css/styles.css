@@ -155,9 +155,17 @@ a:hover { color: #60a5fa; }
   border-color: var(--accent-bright);
   color: var(--accent-bright);
 }
-.btn-header {
+.btn-header,
+.nav a.btn-header {
   padding: 0.45rem 0.9rem;
   font-size: 0.85rem;
+  color: var(--white);
+  border-bottom: 0;
+}
+
+.nav a.btn-header:hover,
+.nav a.btn-header:focus-visible {
+  color: var(--white);
 }
 
 /* Hero */
